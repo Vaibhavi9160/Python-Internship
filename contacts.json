@@ -1,0 +1,56 @@
+{
+  "Rahul sharma": {
+    "phone": "9876543210",
+    "email": "rahul.sharma@gmail.com",
+    "address": "Bangalore",
+    "group": "Friends"
+  },
+  "Priya Nair": {
+    "phone": "9123456789",
+    "email": "priya.nair@gmail.com",
+    "address": "Mysore",
+    "group": "Family"
+  },
+  "Arjun Patel": {
+    "phone": "9988776655",
+    "email": "arjun.patel@company.com",
+    "address": "Mumbai",
+    "group": "Work"
+  },
+  "Sneha Reddy": {
+    "phone": "9345678901",
+    "email": "sneha.reddy@yahoo.com",
+    "address": "Hyderabad",
+    "group": "Family"
+  },
+  "Neha Verma": {
+    "phone": "9012345678",
+    "email": "neha.verma@gmail.com",
+    "address": "Delhi",
+    "group": "Work"
+  },
+  "Kiran Kumar": {
+    "phone": "9765432109",
+    "email": "kiran.kumar@gmail.com",
+    "address": "Chennai",
+    "group": "Family"
+  },
+  "Ananya Rao": {
+    "phone": "9871234560",
+    "email": "ananya.rao@gmail.com",
+    "address": "Delhi",
+    "group": "Friends"
+  },
+  "Rohit singh": {
+    "phone": "9501236763",
+    "email": "rohit.s@gamil.com",
+    "address": "Ahmedabad",
+    "group": "other"
+  },
+  "Meera joshi": {
+    "phone": "9445632177",
+    "email": "meera@email.com",
+    "address": "Kochi",
+    "group": "Family"
+  }
+}
