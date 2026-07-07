@@ -1,0 +1,6 @@
+id,date,amount,category,description
+exp-796543,2026-07-01,250.0,Food,Breakfast at café
+exp-396741,2026-07-02,1200.0,Transport,Monthly bus pass
+exp-576994,2026-07-03,850.0,Groceries,Monthly shopping
+exp-55946,2026-07-08,1500.0,Bills,Electricity bill
+exp-433794,2026-07-15,900.0,Transport,Fuel
