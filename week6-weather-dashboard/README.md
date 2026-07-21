@@ -1,40 +1,235 @@
-# Week 6 - Weather Dashboard Application
+# 🌤️ Weather Dashboard Application
 
-A command-line weather dashboard that can fetch live weather data for a city using Open-Meteo, with optional support for an OpenWeatherMap API key.
+## Week 6 – Python Internship Project
 
-## Features
+### Project Description
 
-- Current weather lookup by city
-- 5-day weather forecast
-- Celsius/Fahrenheit unit toggle
-- Favorite city saving and viewing
-- Weather data export to CSV
-- Built-in fallback to live data from Open-Meteo when no OpenWeather key is configured
+The Weather Dashboard Application is a Python-based application that retrieves real-time weather information using an external weather API. It provides current weather conditions, a 5-day weather forecast, temperature conversion, weather details, and data export features through a user-friendly command-line interface.
 
-## Setup
+This project demonstrates REST API integration, JSON processing, environment variable management, caching, and professional Python project organization.
 
-1. Create and activate a Python virtual environment.
-2. Install dependencies:
+---
+
+# What I Learned
+
+During this project, I learned the following concepts:
+
+1. **API Integration**
+   - Connecting Python applications with external REST APIs.
+   - Using API keys securely.
+
+2. **HTTP Requests**
+   - Sending GET requests using the `requests` library.
+   - Understanding request and response cycles.
+
+3. **JSON Processing**
+   - Reading and parsing JSON responses.
+   - Extracting nested data from APIs.
+
+4. **Error Handling**
+   - Handling invalid city names.
+   - Managing API failures.
+   - Handling network connectivity issues.
+
+5. **Environment Variables**
+   - Storing API keys securely using `.env` files.
+   - Using `python-dotenv` package.
+
+6. **Package Management**
+   - Installing external libraries using `pip`.
+   - Managing project dependencies using `requirements.txt`.
+
+---
+
+# Features
+
+- ✅ Search weather for any city worldwide
+- ✅ Display current weather conditions
+- ✅ Show 5-day weather forecast
+- ✅ Temperature in Celsius or Fahrenheit
+- ✅ Display humidity
+- ✅ Display wind speed
+- ✅ Display atmospheric pressure
+- ✅ Weather condition descriptions
+- ✅ Favorite cities support
+- ✅ API response caching
+- ✅ Weather data export to CSV
+- ✅ Comprehensive error handling
+- ✅ Interactive command-line interface
+
+---
+
+# Project Structure
+
+```
+week6-weather-dashboard/
+
+│── weather_dashboard/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── weather_api.py
+│   ├── weather_parser.py
+│   ├── weather_display.py
+│   ├── cache.py
+│   ├── config.py
+│   └── utils.py
+│
+├── data/
+│   ├── cache.json
+│   ├── favorites.json
+│   └── exports/
+│
+├── tests/
+│   ├── test_api.py
+│   ├── test_parser.py
+│   └── test_display.py
+│
+├── .env
+├── requirements.txt
+├── README.md
+└── run.py
+```
+
+---
+
+# How to Run
+
+### Step 1
+
+Clone the repository.
+
+```bash
+git clone <repository_url>
+```
+
+### Step 2
+
+Navigate to the project folder.
+
+```bash
+cd week6-weather-dashboard
+```
+
+### Step 3
+
+Create a virtual environment.
+
+```bash
+python -m venv .venv
+```
+
+### Step 4
+
+Activate the virtual environment.
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Linux/macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### Step 5
+
+Install the required packages.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Optional: create a `.env` file in the project root with an OpenWeather API key if you want to use OpenWeather instead of the default live Open-Meteo source:
+### Step 6
 
-```env
-OPENWEATHER_API_KEY=your_api_key_here
+Create a `.env` file and add your API key.
+
+```
+API_KEY=your_openweathermap_api_key
 ```
 
-4. Run the dashboard:
+### Step 7
+
+Run the application.
 
 ```bash
-python weather_dashboard/main.py
+python run.py
 ```
 
-## Usage
+---
 
-- Choose option 1 to search for a city.
-- Enter a city name to view the current weather and 5-day forecast.
-- Use option 3 to switch between Celsius and Fahrenheit.
-- Use option 4 to export the current weather results to CSV.
+# Required Libraries
+
+| Library | Purpose |
+|----------|----------|
+| requests | Send HTTP requests to weather API |
+| python-dotenv | Load environment variables |
+| colorama | Colored terminal output (Optional) |
+| json | JSON processing |
+| datetime | Date and time formatting |
+| csv | Export weather reports |
+
+---
+
+# Sample Output
+
+```
+======================================================
+            WEATHER DASHBOARD
+======================================================
+
+Current Weather
+
+City        : Bengaluru
+Temperature : 28°C
+Feels Like  : 30°C
+Humidity    : 68%
+Wind Speed  : 12 km/h
+Pressure    : 1008 hPa
+Condition   : Clear Sky
+
+------------------------------------------------------
+
+5-Day Forecast
+
+Monday      : 29°C
+Tuesday     : 30°C
+Wednesday   : 28°C
+Thursday    : 27°C
+Friday      : 29°C
+
+------------------------------------------------------
+
+Choose an Option
+
+1. Search Weather
+2. View Forecast
+3. Favorite Cities
+4. Export Weather Data
+5. Exit
+
+Enter Choice:
+```
+
+---
+
+# Future Improvements
+
+- Weather alerts
+- Historical weather data
+- Automatic location detection
+- Weather comparison between cities
+- Graphical User Interface (GUI)
+- Weather charts and graphs
+
+---
+
+# Author
+
+**Vaibhavi BH**
+
+Python Internship
+
+Week 6 – Weather Dashboard Application
