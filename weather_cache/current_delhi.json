@@ -1,0 +1,24 @@
+{
+  "name": "Delhi",
+  "sys": {
+    "country": "IN"
+  },
+  "weather": [
+    {
+      "main": "Clouds",
+      "description": "Overcast"
+    }
+  ],
+  "main": {
+    "temp": 27.8,
+    "feels_like": 33.5,
+    "humidity": 87,
+    "pressure": 1002.0
+  },
+  "wind": {
+    "speed": 8.9
+  },
+  "timezone": 0,
+  "dt": 1784649609,
+  "icon": "\u2601\ufe0f"
+}

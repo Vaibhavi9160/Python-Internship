@@ -1,0 +1,13 @@
+City,Delhi
+Units,C
+
+Current Weather
+Description,Overcast
+Temperature,27.8°C
+Feels Like,33.5°C
+Humidity,87
+Wind Speed,8.9
+
+Forecast
+Date,Condition,High,Low
+1970-01-01,Unknown,-100.0°C,100.0°C

@@ -1,0 +1,57 @@
+{
+  "city": {
+    "timezone": 0
+  },
+  "list": [
+    {
+      "date": "2026-07-21",
+      "high_c": 30.3,
+      "low_c": 26.1,
+      "high_f": 86.53999999999999,
+      "low_f": 78.98,
+      "condition": "Thunderstorm",
+      "icon": "\u26c8\ufe0f",
+      "description": "Thunderstorm with hail"
+    },
+    {
+      "date": "2026-07-22",
+      "high_c": 31.9,
+      "low_c": 25.5,
+      "high_f": 89.41999999999999,
+      "low_f": 77.9,
+      "condition": "Thunderstorm",
+      "icon": "\u26c8\ufe0f",
+      "description": "Thunderstorm"
+    },
+    {
+      "date": "2026-07-23",
+      "high_c": 31.9,
+      "low_c": 26.6,
+      "high_f": 89.41999999999999,
+      "low_f": 79.88,
+      "condition": "Thunderstorm",
+      "icon": "\u26c8\ufe0f",
+      "description": "Thunderstorm"
+    },
+    {
+      "date": "2026-07-24",
+      "high_c": 31.1,
+      "low_c": 25.5,
+      "high_f": 87.98,
+      "low_f": 77.9,
+      "condition": "Thunderstorm",
+      "icon": "\u26c8\ufe0f",
+      "description": "Thunderstorm with hail"
+    },
+    {
+      "date": "2026-07-25",
+      "high_c": 32.1,
+      "low_c": 26.1,
+      "high_f": 89.78,
+      "low_f": 78.98,
+      "condition": "Thunderstorm",
+      "icon": "\u26c8\ufe0f",
+      "description": "Thunderstorm"
+    }
+  ]
+}
