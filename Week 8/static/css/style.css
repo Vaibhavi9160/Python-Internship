@@ -1,0 +1,11 @@
+:root { --ink: #1d342f; --paper: #faf8f2; --leaf: #d9e8db; }
+body { background: var(--paper); color: #202522; min-height: 100vh; }
+.navbar { background: var(--ink); }
+.hero { background: var(--leaf); }
+.form-card { max-width: 460px; background: #fff; padding: 2rem; border-radius: 1rem; box-shadow: 0 .25rem 1rem rgba(0,0,0,.08); }
+.editor-card, .article { max-width: 800px; }
+.editor-card { background: #fff; padding: 2rem; border-radius: 1rem; box-shadow: 0 .25rem 1rem rgba(0,0,0,.08); }
+.article-body { font-size: 1.12rem; line-height: 1.9; }
+.card { transition: transform .2s ease; }
+.card:hover { transform: translateY(-3px); }
+footer { margin-top: 3rem; }
