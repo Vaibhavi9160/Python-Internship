@@ -1,0 +1,2 @@
+[console_scripts]
+advanced-lib = advanced_python_lib.cli:main
