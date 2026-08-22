@@ -1,0 +1,12 @@
+Flask==3.1.2
+gunicorn==23.0.0
+prometheus-client==0.23.1
+psycopg2-binary==2.9.10
+redis==6.4.0
+
+# Development and CI
+black==25.1.0
+isort==6.0.1
+mypy==1.17.1
+pytest==8.4.1
+pytest-cov==6.2.1
