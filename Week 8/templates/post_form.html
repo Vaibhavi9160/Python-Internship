@@ -1,0 +1,5 @@
+{% extends 'base.html' %}
+{% block title %}{{ 'Edit post' if post else 'Write a post' }} — Leaf & Ink{% endblock %}
+{% block content %}
+<div class="editor-card mx-auto"><h1 class="h2 mb-4">{{ 'Edit your post' if post else 'Write something worth sharing' }}</h1><form method="post"><label class="form-label">Title</label><input class="form-control form-control-lg mb-3" name="title" maxlength="150" required value="{{ request.form.get('title', post.title if post else '') }}"><label class="form-label">Your story</label><textarea class="form-control mb-4" name="body" rows="12" required>{{ request.form.get('body', post.body if post else '') }}</textarea><button class="btn btn-dark">{{ 'Save changes' if post else 'Publish post' }}</button><a class="btn btn-link text-secondary" href="{{ url_for('post_detail', post_id=post.id) if post else url_for('index') }}">Cancel</a></form></div>
+{% endblock %}

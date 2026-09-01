@@ -1,0 +1,5 @@
+{% extends 'base.html' %}
+{% block title %}Join — Leaf & Ink{% endblock %}
+{% block content %}
+<div class="form-card mx-auto"><h1 class="h2 mb-4">Create your account</h1><form method="post"><label class="form-label">Username</label><input class="form-control mb-3" name="username" value="{{ request.form.get('username', '') }}" required maxlength="30"><label class="form-label">Email</label><input class="form-control mb-3" name="email" type="email" value="{{ request.form.get('email', '') }}" required><label class="form-label">Password</label><input class="form-control mb-3" name="password" type="password" required><label class="form-label">Confirm password</label><input class="form-control mb-4" name="confirm_password" type="password" required><button class="btn btn-dark w-100">Create account</button></form></div>
+{% endblock %}

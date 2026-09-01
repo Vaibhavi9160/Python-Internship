@@ -1,0 +1,14 @@
+Test Case 1
+Favorite Food: Rice
+Favorite Color: Blue
+Expected Result: Information displayed successfully.
+
+Test Case 2
+Favorite Food: Dosa
+Favorite Color: Green
+Expected Result: Information displayed successfully.
+
+Test Case 3
+Favorite Food: (empty)
+Favorite Color: Red
+Expected Result: Program asks user to enter favorite food again.

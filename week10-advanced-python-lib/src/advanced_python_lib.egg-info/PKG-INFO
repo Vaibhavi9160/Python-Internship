@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: advanced-python-lib
+Version: 0.1.0
+Summary: Advanced Python library demonstrating decorators, generators, context managers, and metaclasses
+Author: Vaibhavi BH
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: isort; extra == "dev"
+Requires-Dist: hypothesis; extra == "dev"
+Dynamic: license-file
+
+# advanced-python-lib
+
+Scaffolded utilities: decorators, generators, context managers, metaclasses, validation, and serialization.

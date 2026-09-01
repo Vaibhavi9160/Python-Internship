@@ -1,0 +1,33 @@
+order_id,order_date,customer_id,product_category,product_name,quantity,unit_price,region,country,discount
+1001,2024-01-03,C001,Electronics,Laptop,1,999.99,North America,USA,0.10
+1002,2024-01-08,C002,Home,Ergonomic Chair,2,89.99,Europe,UK,0.00
+1003,2024-01-10,C003,Apparel,T-Shirt,3,24.99,North America,Canada,0.05
+1004,2024-01-12,C004,Electronics,Smartphone,1,699.99,Asia,India,0.15
+1005,2024-01-18,C005,Home,Desk Lamp,4,39.99,Europe,Germany,0.00
+1006,2024-02-02,C006,Apparel,Jeans,2,59.99,North America,USA,0.10
+1007,2024-02-06,C007,Electronics,Tablet,1,449.99,Asia,India,0.20
+1008,2024-02-10,C008,Home,Office Chair,1,129.99,North America,USA,0.00
+1009,2024-02-15,C009,Apparel,Coat,1,119.99,Europe,France,0.12
+1010,2024-02-21,C010,Electronics,Headphones,2,149.99,Asia,Japan,0.05
+1011,2024-03-01,C001,Electronics,Mouse,2,29.99,North America,USA,0.00
+1012,2024-03-06,C011,Home,Bookshelf,1,199.99,Europe,Spain,0.00
+1013,2024-03-09,C012,Apparel,Sneakers,2,89.99,North America,Mexico,0.08
+1014,2024-03-14,C013,Electronics,Monitor,1,249.99,Europe,Italy,0.10
+1015,2024-03-20,C014,Home,Coffee Mug,5,9.99,Asia,China,0.00
+1016,2024-04-03,C015,Apparel,Blazer,1,89.99,North America,USA,0.15
+1017,2024-04-05,C016,Electronics,Keyboard,2,79.99,Europe,Netherlands,0.05
+1018,2024-04-11,C017,Home,Plant Pot,3,14.99,Asia,Singapore,0.00
+1019,2024-04-18,C018,Apparel,Socks,6,7.99,North America,Canada,0.00
+1020,2024-04-24,C019,Electronics,Smartwatch,1,299.99,Europe,Germany,0.10
+1021,2024-05-02,C020,Home,Throw Blanket,2,34.99,North America,USA,0.00
+1022,2024-05-10,C021,Apparel,Hat,3,19.99,Asia,India,0.05
+1023,2024-05-14,C022,Electronics,Camera,1,599.99,Europe,UK,0.20
+1024,2024-05-20,C023,Home,Desk Organizer,4,12.99,North America,USA,0.00
+1025,2024-05-29,C024,Apparel,Dress,2,69.99,Europe,France,0.10
+1026,2024-06-04,C025,Electronics,Laptop,1,999.99,Asia,Australia,0.10
+1027,2024-06-09,C026,Home,Chair,2,89.99,North America,USA,0.00
+1028,2024-06-12,C027,Apparel,Jeans,2,59.99,Europe,Spain,0.05
+1029,2024-06-19,C028,Electronics,Smartphone,1,699.99,North America,Canada,0.00
+1030,2024-06-27,C029,Home,Desk Lamp,3,39.99,Europe,Germany,0.10
+1031,2024-07-01,,Electronics,Tablet,1,449.99,Asia,Japan,0.20
+1032,2024-07-01,C001,Electronics,Tablet,1,449.99,Asia,Japan,0.20

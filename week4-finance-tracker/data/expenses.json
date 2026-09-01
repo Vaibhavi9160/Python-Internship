@@ -1,0 +1,37 @@
+[
+  {
+    "id": "exp-796543",
+    "date": "2026-07-01",
+    "amount": 250.0,
+    "category": "Food",
+    "description": "Breakfast at caf\u00e9"
+  },
+  {
+    "id": "exp-396741",
+    "date": "2026-07-02",
+    "amount": 1200.0,
+    "category": "Transport",
+    "description": "Monthly bus pass"
+  },
+  {
+    "id": "exp-576994",
+    "date": "2026-07-03",
+    "amount": 850.0,
+    "category": "Groceries",
+    "description": "Monthly shopping"
+  },
+  {
+    "id": "exp-55946",
+    "date": "2026-07-08",
+    "amount": 1500.0,
+    "category": "Bills",
+    "description": "Electricity bill"
+  },
+  {
+    "id": "exp-433794",
+    "date": "2026-07-15",
+    "amount": 900.0,
+    "category": "Transport",
+    "description": "Fuel"
+  }
+]

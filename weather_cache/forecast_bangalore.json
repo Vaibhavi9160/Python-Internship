@@ -1,0 +1,57 @@
+{
+  "city": {
+    "timezone": 0
+  },
+  "list": [
+    {
+      "date": "2026-07-21",
+      "high_c": 30.3,
+      "low_c": 27.6,
+      "high_f": 86.53999999999999,
+      "low_f": 81.68,
+      "condition": "Drizzle",
+      "icon": "\ud83c\udf26\ufe0f",
+      "description": "Light drizzle"
+    },
+    {
+      "date": "2026-07-22",
+      "high_c": 30.9,
+      "low_c": 27.4,
+      "high_f": 87.61999999999999,
+      "low_f": 81.32,
+      "condition": "Drizzle",
+      "icon": "\ud83c\udf26\ufe0f",
+      "description": "Light drizzle"
+    },
+    {
+      "date": "2026-07-23",
+      "high_c": 32.0,
+      "low_c": 27.5,
+      "high_f": 89.6,
+      "low_f": 81.5,
+      "condition": "Drizzle",
+      "icon": "\ud83c\udf26\ufe0f",
+      "description": "Light drizzle"
+    },
+    {
+      "date": "2026-07-24",
+      "high_c": 32.0,
+      "low_c": 27.9,
+      "high_f": 89.6,
+      "low_f": 82.22,
+      "condition": "Drizzle",
+      "icon": "\ud83c\udf26\ufe0f",
+      "description": "Light drizzle"
+    },
+    {
+      "date": "2026-07-25",
+      "high_c": 32.8,
+      "low_c": 28.1,
+      "high_f": 91.03999999999999,
+      "low_f": 82.58,
+      "condition": "Clouds",
+      "icon": "\u2601\ufe0f",
+      "description": "Overcast"
+    }
+  ]
+}
