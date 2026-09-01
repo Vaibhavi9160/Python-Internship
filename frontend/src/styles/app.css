@@ -1,0 +1,278 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: white;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 2rem;
+}
+
+.auth-card,
+.panel {
+  background: rgba(17, 24, 39, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.3);
+}
+
+.auth-card {
+  width: min(100%, 420px);
+  padding: 2rem;
+}
+
+.auth-card h1,
+.auth-card h2,
+.topbar h1,
+.panel h2,
+.panel h3 {
+  margin-bottom: 0.75rem;
+}
+
+.auth-footer {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.auth-footer a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.dashboard-shell {
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e5e7eb;
+  padding: 2rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.12rem;
+  color: #a5b4fc;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1.5rem;
+}
+
+.panel {
+  padding: 1.2rem;
+  color: #e5e7eb;
+}
+
+.main-panel {
+  min-height: 560px;
+}
+
+.panel-header,
+.action-row,
+.task-create-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.compact-form textarea,
+.task-create-form textarea,
+.modal-card textarea {
+  width: 100%;
+  min-height: 72px;
+  resize: vertical;
+}
+
+.task-create-form {
+  align-items: end;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.58);
+}
+
+.task-create-form .input-group { flex: 1; margin: 0; }
+.task-create-form textarea { flex: 1; }
+.task-create-form select { width: 140px; margin: 0; }
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.project-list {
+  list-style: none;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.project-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.project-item.active {
+  border: 1px solid #818cf8;
+}
+
+.project-select {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  text-align: left;
+  flex: 1;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.project-select small { color: #a5b4fc; }
+
+.icon-button,
+.text-button,
+.alert-banner button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #c7d2fe;
+  padding: 0.2rem;
+  cursor: pointer;
+}
+
+.icon-button { font-size: 1.1rem; }
+.text-button { font-weight: 600; }
+.task-delete { margin-left: 0.35rem; }
+
+.task-form {
+  margin-bottom: 1.25rem;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.task-card {
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 12px;
+  padding: 0.85rem;
+}
+
+.task-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.task-delete {
+  border: none;
+  background: transparent;
+  color: #fca5a5;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.kanban-column {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 12px;
+  padding: 0.75rem;
+  min-height: 240px;
+}
+
+.kanban-column h3 { display: flex; justify-content: space-between; }
+.kanban-column h3 span { color: #a5b4fc; font-size: 0.85rem; }
+
+.empty-state {
+  color: #cbd5e1;
+  opacity: 0.8;
+}
+
+.empty-state.small {
+  font-size: 0.88rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.alert-banner {
+  margin-bottom: 1rem;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fecaca;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.error-message {
+  color: #fca5a5;
+  margin-bottom: 0.75rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+select {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.9);
+  color: white;
+  margin-top: 0.5rem;
+}
+
+.read-only-note { margin: 1rem 0; color: #cbd5e1; }
+.empty-view { min-height: 420px; display: grid; place-content: center; text-align: center; gap: 0.75rem; color: #cbd5e1; }
+.project-heading { align-items: start; }
+.modal-backdrop { position: fixed; inset: 0; display: grid; place-items: center; padding: 1rem; background: rgba(2, 6, 23, 0.75); z-index: 5; }
+.modal-card { width: min(100%, 520px); display: flex; flex-direction: column; gap: 0.75rem; padding: 1.4rem; border: 1px solid rgba(148, 163, 184, 0.24); border-radius: 16px; background: #111827; box-shadow: 0 24px 65px rgba(0, 0, 0, 0.45); }
+.modal-card .input-group { margin: 0; }
+
+@media (max-width: 960px) {
+  .dashboard-grid,
+  .kanban-board {
+    grid-template-columns: 1fr;
+  }
+
+  .task-create-form { align-items: stretch; flex-direction: column; }
+  .task-create-form select { width: 100%; }
+}
